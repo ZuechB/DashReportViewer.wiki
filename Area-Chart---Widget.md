@@ -1,3 +1,5 @@
+### <a href="https://github.com/ZuechB/DashReportViewer/wiki/Widgets"><- Go Back</a>
+
 <code>
     var widgets = new List<Widget>();
     var dataPoints = new List<AreaChartDataPoint>();
